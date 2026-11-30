@@ -51,12 +51,6 @@ laptop-recommender-cf-kmedoids/
 ├── data/
 └── README.md
 ```
-
-
-## Screenshots
-
-`[tambahkan screenshot halaman rekomendasi pengguna lama, input preferensi pengguna baru, dan halaman admin]`
-
 ## Author
 
 **Jojor Maria Sitompul**
